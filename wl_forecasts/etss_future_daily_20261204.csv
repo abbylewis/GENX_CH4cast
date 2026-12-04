@@ -1,0 +1,9 @@
+datetime,model_id,variable,horizon,prediction
+2026-12-04,noaa_gestofs,cwl,0,0.21223191333333333
+2026-12-05,noaa_gestofs,cwl,1,0.1706676734
+2026-12-06,noaa_gestofs,cwl,2,0.21209196936666666
+2026-12-07,noaa_gestofs,cwl,3,0.46850098125
+2026-12-08,noaa_gestofs,cwl,4,0.084318402875
+2026-12-09,noaa_gestofs,cwl,5,0.20103805629166666
+2026-12-10,noaa_gestofs,cwl,6,0.1160357007
+2026-12-11,noaa_gestofs,cwl,7,0.11563725633802817
