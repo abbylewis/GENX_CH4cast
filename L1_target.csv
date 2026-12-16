@@ -1907,6 +1907,7 @@
 "gcrew",3,2026-12-12,"P1D","CH4_slope_umol_m2_day",0.000775903947556465,11
 "gcrew",3,2026-12-13,"P1D","CH4_slope_umol_m2_day",NA,11
 "gcrew",3,2026-12-14,"P1D","CH4_slope_umol_m2_day",0.000452166074839774,11
+"gcrew",3,2026-12-15,"P1D","CH4_slope_umol_m2_day",0.000749794814063742,4
 "gcrew",4,2025-03-19,"P1D","CH4_slope_umol_m2_day",0.000718402617976831,11
 "gcrew",4,2025-03-20,"P1D","CH4_slope_umol_m2_day",0.000433277705463321,11
 "gcrew",4,2025-03-21,"P1D","CH4_slope_umol_m2_day",0.000614849216060941,11
@@ -3815,6 +3816,7 @@
 "gcrew",6,2026-12-12,"P1D","CH4_slope_umol_m2_day",0.000377696061681533,11
 "gcrew",6,2026-12-13,"P1D","CH4_slope_umol_m2_day",NA,11
 "gcrew",6,2026-12-14,"P1D","CH4_slope_umol_m2_day",0.000475457544389401,11
+"gcrew",6,2026-12-15,"P1D","CH4_slope_umol_m2_day",0.000539837626139405,4
 "gcrew",7,2025-03-19,"P1D","CH4_slope_umol_m2_day",0.000670825204188694,11
 "gcrew",7,2025-03-20,"P1D","CH4_slope_umol_m2_day",0.000692098850302438,11
 "gcrew",7,2025-03-21,"P1D","CH4_slope_umol_m2_day",0.000783068204645256,11
