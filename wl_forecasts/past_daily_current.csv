@@ -594,3 +594,4 @@ datetime,variable,model_id,prediction,site_id
 2026-12-23,cwl,noaa_gestofs,0.2916145925,gcrew
 2026-12-24,cwl,noaa_gestofs,0.6160892916666667,gcrew
 2026-12-25,cwl,noaa_gestofs,-0.01606553007916666,gcrew
+2026-12-26,cwl,noaa_gestofs,-0.0667674882375,gcrew
