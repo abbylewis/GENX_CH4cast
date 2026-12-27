@@ -12242,3 +12242,9 @@ datetime,variable,site_id,model_id,prediction
 2026-12-26,Rain_mm_sum,gcrew,noaa_gefs,0
 2026-12-26,ShortwaveRadiation_Wm2,gcrew,noaa_gefs,110.20499801635742
 2026-12-26,WindSpeed_ms_mean,gcrew,noaa_gefs,4.652817757050268
+2026-12-27,AirTemp_C_mean,gcrew,noaa_gefs,5.860219573974632
+2026-12-27,Pressure_Pa,gcrew,noaa_gefs,102232.0400390625
+2026-12-27,RH_percent_mean,gcrew,noaa_gefs,67.29783964157104
+2026-12-27,Rain_mm_sum,gcrew,noaa_gefs,1.15999998152256
+2026-12-27,ShortwaveRadiation_Wm2,gcrew,noaa_gefs,47.98749923706055
+2026-12-27,WindSpeed_ms_mean,gcrew,noaa_gefs,3.7311201238361473
